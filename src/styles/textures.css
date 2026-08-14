@@ -1,0 +1,16 @@
+.texture-charcoal {
+  background-color: var(--color-bg-primary);
+  background-image:
+    radial-gradient(circle at 75% 30%, rgba(244, 106, 31, .08), transparent 25%),
+    linear-gradient(115deg, transparent 0 48%, rgba(255, 255, 255, .018) 49% 50%, transparent 51% 100%);
+  background-size: auto, 22px 22px;
+}
+
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .hero-fire { animation: hero-drift 14s ease-in-out 1s infinite alternate; }
+}
+
+@keyframes hero-drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(1%, -0.5%, 0) scale(1.015); }
+}

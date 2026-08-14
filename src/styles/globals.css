@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: var(--color-bg-primary);
+  --color-bg-secondary: var(--color-bg-secondary);
+  --color-card: var(--color-card);
+  --color-border: var(--color-border);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-brand-orange: var(--color-brand-orange);
+  --color-brand-red: var(--color-brand-red);
+  --color-brand-mustard: var(--color-brand-mustard);
+  --font-display: "Bebas Neue", "Arial Narrow", sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --spacing-section: clamp(5rem, 10vw, 9rem);
+}
+
+:root {
+  --color-bg-primary: #090909;
+  --color-bg-secondary: #111111;
+  --color-card: #181818;
+  --color-border: #2b2b2b;
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #b8b8b8;
+  --color-brand-orange: #f46a1f;
+  --color-brand-red: #c03522;
+  --color-brand-mustard: #d7a320;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; min-width: 320px; background: var(--color-bg-primary); color: var(--color-text-primary); overflow-x: hidden; font-family: "Manrope", ui-sans-serif, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--color-brand-orange); color: #090909; }
+:focus-visible { outline: 2px solid var(--color-brand-orange); outline-offset: 3px; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--color-bg-primary); }
+::-webkit-scrollbar-thumb { border: 3px solid var(--color-bg-primary); border-radius: 999px; background: #444; }
+.skip-link { position: fixed; left: 1rem; top: -5rem; z-index: 100; border-radius: 0.75rem; background: var(--color-brand-orange); padding: .75rem 1rem; color: #090909; font-weight: 700; }
+.skip-link:focus { top: 1rem; }
+.nav-link::after { content: ""; position: absolute; left: 0; bottom: .35rem; width: 100%; height: 1px; background: var(--color-brand-orange); transform: scaleX(0); transform-origin: left; transition: transform 220ms ease; }
+.nav-link:hover::after, .nav-link:focus-visible::after { transform: scaleX(1); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
